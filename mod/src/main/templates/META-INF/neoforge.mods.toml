@@ -6,8 +6,9 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Clove's Studios"
-credits="Animação de texto baseada no fishText, de Lua_Fish (licença MIT)."
+logoFile="clovebubble_logo.png"
+authors="Logic (7001L) — dev e dono, CEO da Clove's Studios"
+credits="Criado e programado por Logic (7001L), CEO da Clove's Studios. Animação de texto baseada no fishText, de Lua_Fish (licença MIT)."
 description='''
 Balões de fala animados, letra por letra: em cima dos personagens, na tela e em cima da hotbar.
 '''

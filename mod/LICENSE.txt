@@ -1,5 +1,6 @@
 Clove Chat Bubble
-Copyright (c) 2026 Clove's Studios. Todos os direitos reservados.
+Copyright (c) 2026 Logic (7001L) · Clove's Studios. Todos os direitos reservados.
+Criado e programado por Logic (7001L), dev e dono (CEO) da Clove's Studios.
 
 Este mod é da Clove's Studios. Não é permitido copiar, redistribuir, modificar ou usar
 em outros servidores sem autorização por escrito da Clove's Studios. O mod só funciona
