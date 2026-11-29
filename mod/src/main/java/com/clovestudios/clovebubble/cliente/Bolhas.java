@@ -58,6 +58,8 @@ public final class Bolhas {
     static final ModConfigSpec SPEC = B.build();
 
     private static final float PAD = 4, RABO = 4, VAO = 2;
+    // Fundo um pouco atrás das letras; colado nelas (0.01) o contorno de algumas fontes brigava e sumia.
+    private static final float Z_FUNDO = -0.12f;
 
     // Balão em cima de uma entidade. subida = quanto os balões mais novos empurram este para cima (suavizado).
     private static final class NaCabeca {
@@ -298,18 +300,19 @@ public final class Bolhas {
         int a = (int) (((e.fundo >>> 24) & 255) * (1 - f.saida(p)));
         int cor = (a << 24) | (e.fundo & 0xFFFFFF);
         VertexConsumer vc = buf.getBuffer(tipo);
+        float z = rabo ? Z_FUNDO : 0; // rabo = balão no mundo; na interface 2D o fundo fica no mesmo plano e o texto vem depois
         Matrix4f m = pose.last().pose();
-        ret(vc, m, -w + 1, -h, w - 1, PAD, cor, luz);
-        ret(vc, m, -w, -h + 1, -w + 1, PAD - 1, cor, luz);
-        ret(vc, m, w - 1, -h + 1, w, PAD - 1, cor, luz);
-        if (rabo && e.rabinho) for (int k = 0; k < RABO; k++) ret(vc, m, -(RABO - k), PAD + k, RABO - k, PAD + k + 1, cor, luz);
+        ret(vc, m, -w + 1, -h, w - 1, PAD, cor, luz, z);
+        ret(vc, m, -w, -h + 1, -w + 1, PAD - 1, cor, luz, z);
+        ret(vc, m, w - 1, -h + 1, w, PAD - 1, cor, luz, z);
+        if (rabo && e.rabinho) for (int k = 0; k < RABO; k++) ret(vc, m, -(RABO - k), PAD + k, RABO - k, PAD + k + 1, cor, luz, z);
     }
 
-    private static void ret(VertexConsumer vc, Matrix4f m, float x1, float y1, float x2, float y2, int cor, int luz) {
-        vc.addVertex(m, x1, y1, 0.01f).setColor(cor).setLight(luz);
-        vc.addVertex(m, x1, y2, 0.01f).setColor(cor).setLight(luz);
-        vc.addVertex(m, x2, y2, 0.01f).setColor(cor).setLight(luz);
-        vc.addVertex(m, x2, y1, 0.01f).setColor(cor).setLight(luz);
+    private static void ret(VertexConsumer vc, Matrix4f m, float x1, float y1, float x2, float y2, int cor, int luz, float z) {
+        vc.addVertex(m, x1, y1, z).setColor(cor).setLight(luz);
+        vc.addVertex(m, x1, y2, z).setColor(cor).setLight(luz);
+        vc.addVertex(m, x2, y2, z).setColor(cor).setLight(luz);
+        vc.addVertex(m, x2, y1, z).setColor(cor).setLight(luz);
     }
 
     private static void mundo(RenderLevelStageEvent e) {
@@ -344,7 +347,7 @@ public final class Bolhas {
 
     private static void camadas(RegisterGuiLayersEvent e) {
         e.registerAbove(VanillaGuiLayers.HOTBAR, ResourceLocation.fromNamespaceAndPath(CloveBubble.MODID, "hotbar"), (g, dt) -> {
-            if (!ativo || hotbar == null) return;
+            if (!ativo || hotbar == null || Minecraft.getInstance().options.hideGui) return;
             float p = dt.getGameTimeDeltaPartialTick(false);
             PoseStack pose = g.pose();
             pose.pushPose();
@@ -361,7 +364,7 @@ public final class Bolhas {
             desenharAviso(g, dt.getGameTimeDeltaPartialTick(false));
         });
         e.registerAboveAll(ResourceLocation.fromNamespaceAndPath(CloveBubble.MODID, "tela"), (g, dt) -> {
-            if (!ativo || tela == null) return;
+            if (!ativo || tela == null || Minecraft.getInstance().options.hideGui) return;
             float p = dt.getGameTimeDeltaPartialTick(false);
             Estilo es = tela.estilo;
             float esc = es.escala * 1.25f;
