@@ -1,0 +1,3 @@
+{ "_sobre": "Elemento Terra: verde-musgo, firme, som de pedra.",
+  "cor": "#DFF2C8", "contorno": "#3B4A1E", "negrito": true, "sombra": false, "animacao": "nada", "entrada": 4,
+  "fundo": "#B01E2A10", "som": "minecraft:block.stone.hit", "tom": 0.8, "variacao": 0.15, "volume": 0.3 }

@@ -1,0 +1,4 @@
+{ "_sobre": "Grito: grande, vermelho, tremendo, sem pausas.",
+  "cor": "#FFFFFF", "contorno": "#B00000", "negrito": true, "sombra": false, "escala": 1.35, "animacao": "tremer",
+  "entrada": 2, "pausas": {}, "fundo": "#C0400000",
+  "som": "minecraft:entity.ravager.roar", "tom": 1.6, "variacao": 0.2, "volume": 0.12, "somACada": 4 }

@@ -1,0 +1,3 @@
+{ "_sobre": "Fantasma: branco pálido, sem fundo, tremendo de leve.",
+  "cor": "#E8F0FF", "sombra": false, "contorno": "#5C6A80", "animacao": "tremer", "entrada": 12, "saida": 20,
+  "fundo": null, "rabinho": false, "som": "minecraft:entity.allay.ambient_without_item", "tom": 0.7, "variacao": 0.15, "volume": 0.15, "somACada": 3 }

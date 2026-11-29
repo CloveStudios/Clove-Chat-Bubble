@@ -1,0 +1,21 @@
+{
+  "_sobre": "Baseado no magic.lua do fishText: azul-escuro com contorno lilás, mais lento e com som de cofre.",
+  "cor": "#202040",
+  "contorno": "#DDA2FA",
+  "negrito": true,
+  "sombra": false,
+  "espaco": 1,
+  "larguraEspaco": 5,
+  "linha": 11,
+  "entrada": 7,
+  "pausas": { ",": 4, ".": 7, "!": 7, "?": 7 },
+  "fundo": null,
+  "som": "minecraft:block.vault.place",
+  "tom": 0.6,
+  "variacao": 0.1,
+  "volume": 0.2,
+  "destaques": [
+    { "palavras": ["medo", "sangue", "morte", "scary", "red"], "cor": "#FF0000", "contorno": "#600030", "tremer": true },
+    { "palavras": ["verde", "gosma", "green", "goo"], "cor": "#00FF00", "contorno": "#109050" }
+  ]
+}

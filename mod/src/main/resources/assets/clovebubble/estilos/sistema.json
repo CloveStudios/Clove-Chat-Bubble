@@ -1,0 +1,16 @@
+{
+  "_sobre": "Aviso do servidor: amarelo, direto, sem onda.",
+  "cor": "#FFE27A",
+  "sombra": true,
+  "negrito": true,
+  "animacao": "nada",
+  "entrada": 3,
+  "pausas": {},
+  "fundo": "#A0000000",
+  "rabinho": false,
+  "som": "minecraft:ui.button.click",
+  "tom": 1.8,
+  "variacao": 0.05,
+  "volume": 0.15,
+  "somACada": 3
+}

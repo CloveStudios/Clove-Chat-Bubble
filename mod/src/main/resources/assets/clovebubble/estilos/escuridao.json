@@ -1,0 +1,5 @@
+{ "_sobre": "Elemento Escuridão: roxo profundo, lento, sussurro do Vazio.",
+  "cor": "#D9C8FF", "contorno": "#120024", "sombra": false, "animacao": "flutuar", "entrada": 10, "saida": 18, "tempo": 60,
+  "pausas": { ",": 4, ".": 8, "!": 8, "?": 8, "…": 12 },
+  "fundo": "#D0080012", "som": "minecraft:block.sculk_sensor.clicking", "tom": 0.6, "variacao": 0.1, "volume": 0.25, "somACada": 3,
+  "destaques": [ { "palavras": ["vazio", "sombra", "noite"], "cor": "#8F5BFF", "tremer": true } ] }

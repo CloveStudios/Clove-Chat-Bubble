@@ -1,0 +1,4 @@
+{ "_sobre": "Elemento Ar: azul-céu, letras flutuando, sopro de vento.",
+  "cor": "#E6F7FF", "contorno": "#2B6F99", "sombra": false, "animacao": "flutuar", "entrada": 8,
+  "fundo": "#A0123048", "gradiente": ["#E6F7FF", "#9FE3FF", "#FFFFFF"],
+  "som": "minecraft:entity.breeze.idle_air", "tom": 1.4, "variacao": 0.2, "volume": 0.12, "somACada": 3 }

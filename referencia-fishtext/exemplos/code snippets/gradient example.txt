@@ -1,0 +1,36 @@
+Static gradient example
+
+```
+-- Put somewhere at the top
+local pleasantGradient = fishText.gradient.new({"#B700FF", "#FF9900"})
+
+-- Runs when a letter spawns
+function customDialog:onLetterInit(letter, letterIndex, wordIndex, totalIndex, lineIndex)
+
+    local color = pleasantGradient:get(letterIndex/5)
+    letter.color = color
+
+end
+```
+
+
+
+
+Animated gradient example
+```
+-- Put somewhere at the top
+local rainbowGradient = fishText.gradient.new({"#FF0000", "#00FF00", "#0000FF"})
+
+-- Runs when a letter spawns
+function customDialog:onLetterInit(letter, letterIndex, wordIndex, totalIndex, lineIndex)
+
+    letter.i = totalIndex-- Saves the letters index to be used for the text animation
+
+end
+
+function customDialog:onLetterTick(letter, tick, intro, outro)
+    local color = rainbowGradient:get(letter.i/5 + tick/15)
+    letter.color = color
+    letter:applyFormatting()-- Applies the color
+end
+```

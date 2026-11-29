@@ -1,0 +1,3 @@
+{ "_sobre": "Sussurro: pequeno, cinza, itálico e quase sem som.",
+  "cor": "#B8B8C8", "italico": true, "sombra": true, "escala": 0.8, "animacao": "flutuar", "entrada": 8,
+  "fundo": "#60000000", "som": "minecraft:block.wool.step", "tom": 1.2, "variacao": 0.1, "volume": 0.08, "somACada": 3 }

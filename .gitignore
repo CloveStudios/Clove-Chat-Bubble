@@ -1,0 +1,5 @@
+mod/build/
+mod/run/
+mod/run-cliente/
+mod/.gradle/
+*.pem

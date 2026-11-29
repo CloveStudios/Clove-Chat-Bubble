@@ -1,0 +1,16 @@
+{
+  "_sobre": "A fala da Clô: rosa de cerejeira, rápida e com sininho.",
+  "cor": "#FFF3F9",
+  "contorno": "#B0306E",
+  "sombra": false,
+  "fundo": "#C02A0B22",
+  "gradiente": ["#FFE0EF", "#FFB3D9", "#FFFFFF"],
+  "pausas": { ",": 2, ".": 3, "!": 3, "?": 3, "~": 3 },
+  "som": "minecraft:block.amethyst_block.chime",
+  "tom": 1.5,
+  "variacao": 0.2,
+  "volume": 0.25,
+  "destaques": [
+    { "palavras": ["aethra", "aetherbound"], "cor": "#C7B8FF", "contorno": "#221A5C" }
+  ]
+}

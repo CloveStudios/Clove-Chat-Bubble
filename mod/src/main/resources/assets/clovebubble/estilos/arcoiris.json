@@ -1,0 +1,4 @@
+{ "_sobre": "Arco-íris: cada letra de uma cor, girando pelo arco-íris.",
+  "cor": "#FFFFFF", "sombra": true, "animacao": "onda",
+  "gradiente": ["#FF5A5A", "#FFB84A", "#FFF15A", "#6BFF7A", "#5AC8FF", "#9B6BFF"],
+  "fundo": "#90000000", "som": "minecraft:block.amethyst_block.chime", "tom": 1.4, "variacao": 0.4, "volume": 0.2 }

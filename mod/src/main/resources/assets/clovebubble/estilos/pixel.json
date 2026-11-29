@@ -1,0 +1,3 @@
+{ "_sobre": "Pixel: retrô de fliperama, letras pulando, moedinha.",
+  "cor": "#FFFFFF", "contorno": "#3A1E6E", "negrito": true, "sombra": false, "espaco": 1, "animacao": "pular",
+  "fundo": "#C01A0B3A", "som": "minecraft:entity.experience_orb.pickup", "tom": 1.3, "variacao": 0.3, "volume": 0.12 }

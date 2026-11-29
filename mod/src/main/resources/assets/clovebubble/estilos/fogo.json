@@ -1,0 +1,5 @@
+{ "_sobre": "Elemento Fogo: laranja que tremula, estalo de brasa.",
+  "cor": "#FFE2A8", "contorno": "#5A1400", "sombra": false, "animacao": "pular", "entrada": 4,
+  "fundo": "#B0300800", "gradiente": ["#FFD24A", "#FF7A1A", "#FF3B1A", "#FF7A1A"],
+  "som": "minecraft:block.fire.ambient", "tom": 1.6, "variacao": 0.3, "volume": 0.35,
+  "destaques": [ { "palavras": ["fogo", "queimar", "brasa", "chama"], "cor": "#FF3B1A", "tremer": true } ] }

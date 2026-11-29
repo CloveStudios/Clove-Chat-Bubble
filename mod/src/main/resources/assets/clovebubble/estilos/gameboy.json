@@ -1,0 +1,21 @@
+{
+  "_sobre": "Baseado no gameboy.lua do fishText: verde de tela de Game Boy e bipe de note block.",
+  "cor": "#8BAC0F",
+  "contorno": "#0F380F",
+  "negrito": true,
+  "sombra": false,
+  "espaco": 2,
+  "larguraEspaco": 5,
+  "linha": 11,
+  "entrada": 7,
+  "pausas": { ",": 4, ".": 7, "!": 7, "?": 7 },
+  "fundo": "#C09BBC0F",
+  "animacao": "nada",
+  "som": "minecraft:block.note_block.bit",
+  "tom": 1.2,
+  "variacao": 0.2,
+  "volume": 0.2,
+  "destaques": [
+    { "palavras": ["preguiça", "lazy"], "cor": "#0F380F", "contorno": "#8BAC0F", "tremer": true }
+  ]
+}

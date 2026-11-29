@@ -1,0 +1,22 @@
+{
+  "_sobre": "A voz do narrador: lenta, roxa como o Éter, grave.",
+  "cor": "#F2F0FF",
+  "contorno": "#221A5C",
+  "sombra": false,
+  "linha": 11,
+  "entrada": 9,
+  "saida": 16,
+  "tempo": 70,
+  "tempoPorLetra": 1.5,
+  "pausas": { ",": 5, ".": 10, "!": 10, "?": 10, "…": 14 },
+  "fundo": "#D0070B24",
+  "gradiente": ["#F2F0FF", "#C7B8FF", "#8F7BFF", "#C7B8FF"],
+  "som": "minecraft:block.amethyst_cluster.step",
+  "tom": 0.7,
+  "variacao": 0.08,
+  "volume": 0.3,
+  "somACada": 3,
+  "destaques": [
+    { "palavras": ["vazio", "void"], "cor": "#8F7BFF", "contorno": "#000000", "tremer": true }
+  ]
+}

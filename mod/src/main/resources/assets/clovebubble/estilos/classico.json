@@ -1,0 +1,11 @@
+{
+  "_sobre": "O balão padrão do fishText: texto claro com sombra, letras subindo em onda.",
+  "cor": "#D5E7EB",
+  "sombra": true,
+  "fundo": "#80000000",
+  "animacao": "onda",
+  "som": "minecraft:block.note_block.hat",
+  "tom": 1.6,
+  "variacao": 0.15,
+  "volume": 0.12
+}

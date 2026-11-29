@@ -1,0 +1,4 @@
+{ "_sobre": "Texto do aviso da administração (a faixa vermelha é desenhada pelo mod).",
+  "cor": "#FFFFFF", "sombra": true, "negrito": true, "animacao": "nada", "entrada": 3, "saida": 12, "tempo": 140,
+  "pausas": { ",": 3, ".": 6, "!": 6, "?": 6 }, "fundo": null, "rabinho": false,
+  "som": "minecraft:block.note_block.bit", "tom": 0.9, "variacao": 0.05, "volume": 0.25, "somACada": 2 }

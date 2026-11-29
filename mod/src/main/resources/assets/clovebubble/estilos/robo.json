@@ -1,0 +1,4 @@
+{ "_sobre": "Robô: verde de terminal, rápido, bipes.",
+  "cor": "#7CFF8A", "sombra": false, "contorno": "#062A0C", "animacao": "nada", "entrada": 1, "saida": 6,
+  "pausas": { ".": 2 }, "fundo": "#E0000A02", "rabinho": false,
+  "som": "minecraft:block.note_block.bit", "tom": 1.9, "variacao": 0.0, "volume": 0.18, "somACada": 1 }
