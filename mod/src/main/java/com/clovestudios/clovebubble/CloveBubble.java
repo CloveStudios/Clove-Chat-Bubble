@@ -97,11 +97,13 @@ public final class CloveBubble {
     }
 
     private static void enviar(ServerPlayer p, BolhaPayload b) {
-        if (licenciado()) PacketDistributor.sendToPlayer(p, b);
+        // Jogador sem o mod não tem o canal: mandar mesmo assim derruba ele do servidor.
+        if (licenciado() && p.connection.hasChannel(BolhaPayload.TYPE)) PacketDistributor.sendToPlayer(p, b);
     }
 
     private static void enviarTodos(BolhaPayload b) {
-        if (licenciado()) PacketDistributor.sendToAllPlayers(b);
+        var srv = net.neoforged.neoforge.server.ServerLifecycleHooks.getCurrentServer();
+        if (srv != null) for (ServerPlayer p : srv.getPlayerList().getPlayers()) enviar(p, b);
     }
 
     // ---------------------------------------------------------------- quem entra
