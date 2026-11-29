@@ -1,5 +1,9 @@
 Clove Chat Bubble
-Copyright (c) 2026 Clove's Studios
+Copyright (c) 2026 Clove's Studios. Todos os direitos reservados.
+
+Este mod é da Clove's Studios. Não é permitido copiar, redistribuir, modificar ou usar
+em outros servidores sem autorização por escrito da Clove's Studios. O mod só funciona
+em servidores com licença emitida pela Clove's Studios.
 
 Partes do motor de animação de texto (tempo por letra, pausas na pontuação,
 quebra de linha, entrada e saída das letras com easing, mistura de cores em
